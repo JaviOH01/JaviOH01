@@ -48,9 +48,14 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 Github Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=JaviOH01&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=JaviOH01&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JaviOH01&theme=github_dark" alt="Profile Details" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JaviOH01&theme=github_dark" alt="Top Languages by Repo" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JaviOH01&theme=github_dark" alt="Top Languages by Commit" width="49%" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JaviOH01&theme=github_dark" alt="GitHub Stats" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JaviOH01&theme=github_dark&utcOffset=1" alt="Commits per Hour" width="49%" />
 </div>
